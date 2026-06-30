@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  
+  <!-- SEO -->
+  <title>Bakheeta Coffee — Premium Coffee in Abu Dhabi</title>
+  <meta name="description" content="Bakheeta Coffee brings you the finest specialty coffee experience in Abu Dhabi. Explore our menu, discover our story, and visit us today.">
+  <meta name="keywords" content="coffee, Abu Dhabi, cafe, bakheeta, specialty coffee, arabic coffee, UAE">
+  <meta name="author" content="Bakheeta Coffee">
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="Bakheeta Coffee — Premium Coffee in Abu Dhabi">
+  <meta property="og:description" content="The finest specialty coffee experience in Abu Dhabi.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="./images/hero.png">
+  
+  <!-- PWA Meta -->
+  <link rel="manifest" href="./manifest.json">
+  <meta name="theme-color" content="#1A0F0A">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Bakheeta">
+  <link rel="apple-touch-icon" href="./images/icon-192.png">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="./images/icon-192.png">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <!-- ============================================
+       TOP NAVIGATION
+       ============================================ -->
+  <nav class="top-nav" id="topNav">
+    <div class="nav-logo">
+      <img src="./images/icon-192.png" alt="Bakheeta Logo" class="nav-logo-icon">
+      <span class="nav-logo-text">Bakh<span>eeta</span></span>
+    </div>
+    <div class="nav-links" id="navLinks">
+      <a href="#" data-page="home" class="active">Home</a>
+      <a href="#" data-page="menu">Menu</a>
+      <a href="#" data-page="about">About</a>
+      <a href="#" data-page="contact">Contact</a>
+    </div>
+    <button class="cart-btn" id="cartToggleTop" aria-label="Open cart">
+      🛒
+      <span class="cart-badge" id="cartBadgeTop">0</span>
+    </button>
+  </nav>
+
+  <!-- ============================================
+       HERO / HOME SECTION
+       ============================================ -->
+  <section id="home" class="section active">
+    <div class="hero">
+      <div class="hero-bg">
+        <img src="./images/hero.png" alt="Bakheeta Coffee ambiance" loading="eager">
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <div class="hero-badge">
+          ☕ Abu Dhabi's Finest
+        </div>
+        <h1>Bakh<span class="highlight">eeta</span></h1>
+        <p class="hero-tagline">Where Every Sip Tells a Story</p>
+        <p class="hero-description">
+          Experience the art of specialty coffee in the heart of Abu Dhabi. 
+          Hand-roasted beans, crafted with passion, served with love.
+        </p>
+
+        <!-- Promotion Banner -->
+        <div class="promo-banner" id="promoBanner">
+          <div class="promo-icon">🎉</div>
+          <div class="promo-text">
+            <strong>Buy 2, Get 1 FREE!</strong>
+            <span>Add any 3 items — the cheapest one is on us</span>
+          </div>
+          <button class="btn btn-primary promo-cta" data-navigate="menu" id="promo-shop-btn">Order Now</button>
+        </div>
+
+        <div class="hero-buttons">
+          <button class="btn btn-primary" data-navigate="menu" id="hero-explore-btn">
+            Explore Menu ☕
+          </button>
+          <button class="btn btn-secondary" data-navigate="contact" id="hero-visit-btn">
+            📍 Visit Us
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       MENU SECTION
+       ============================================ -->
+  <section id="menu" class="section">
+    <div class="container">
+      <div class="menu-header">
+        <span class="section-label">Our Menu</span>
+        <h2 class="section-title">Crafted with Passion</h2>
+        <p class="section-subtitle" style="margin: 0 auto;">
+          From classic espresso to signature creations — every cup is a masterpiece.
+        </p>
+      </div>
+
+      <!-- Showcase Images -->
+      <div class="menu-showcase">
+        <img src="./images/coffee-drinks.png" alt="Bakheeta specialty coffee drinks" loading="lazy">
+        <img src="./images/food.png" alt="Bakheeta pastries and food" loading="lazy">
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="menu-tabs" id="menuTabs">
+        <button class="menu-tab active" data-category="all">All</button>
+        <button class="menu-tab" data-category="hot">☕ Hot Drinks</button>
+        <button class="menu-tab" data-category="cold">🧊 Cold Drinks</button>
+        <button class="menu-tab" data-category="food">🥐 Food</button>
+      </div>
+
+      <!-- Product Grid -->
+      <div class="menu-grid" id="menuGrid">
+        <!-- Products are injected via JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       ABOUT SECTION
+       ============================================ -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="about-content">
+        <div class="about-grid">
+          <div class="about-text">
+            <span class="section-label">Our Story</span>
+            <h2 class="section-title">Born from a Love of Coffee</h2>
+            <p class="about-story">
+              <strong>Bakheeta</strong> was born from a simple passion — to bring the world's finest 
+              coffee to the vibrant city of Abu Dhabi. Our name, inspired by the Arabic tradition of 
+              hospitality, reflects our commitment to making every guest feel at home.
+              <br><br>
+              We source our beans from the best farms across Ethiopia, Colombia, and Brazil, 
+              hand-roasting them in small batches to unlock their fullest flavor. Every cup we serve 
+              is a celebration of <strong>craft, culture, and community</strong>.
+              <br><br>
+              Whether you're starting your morning with a rich Arabic coffee or winding down with a 
+              creamy iced latte — at Bakheeta, every sip is an experience.
+            </p>
+
+            <div class="about-values">
+              <div class="value-card">
+                <span class="value-icon">🌿</span>
+                <div>
+                  <h4>Quality First</h4>
+                  <p>Single-origin beans, hand-roasted daily for peak freshness and flavor.</p>
+                </div>
+              </div>
+              <div class="value-card">
+                <span class="value-icon">🤝</span>
+                <div>
+                  <h4>Community</h4>
+                  <p>A warm space where Abu Dhabi comes together — friends, family, and ideas.</p>
+                </div>
+              </div>
+              <div class="value-card">
+                <span class="value-icon">🏛️</span>
+                <div>
+                  <h4>Abu Dhabi Heritage</h4>
+                  <p>Blending global coffee culture with Emirati hospitality and warmth.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-image">
+            <img src="./images/hero.png" alt="Inside Bakheeta Coffee" loading="lazy">
+          </div>
+        </div>
+
+        <!-- Stats -->
+        <div class="about-stats">
+          <div class="stat-card">
+            <div class="stat-number">5+</div>
+            <div class="stat-label">Years</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">20K+</div>
+            <div class="stat-label">Happy Cups</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">4.9</div>
+            <div class="stat-label">Rating ⭐</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       CONTACT SECTION
+       ============================================ -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="contact-content">
+        <div class="contact-header">
+          <span class="section-label">Get in Touch</span>
+          <h2 class="section-title">Visit Bakheeta</h2>
+          <p class="section-subtitle" style="margin: 0 auto;">
+            We'd love to see you! Drop by for a cup, or reach out anytime.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Info Cards -->
+          <div class="contact-info">
+            <div class="contact-card">
+              <div class="contact-card-icon">📍</div>
+              <div class="contact-card-text">
+                <h4>Location</h4>
+                <p>Al Maryah Island, Abu Dhabi, UAE</p>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-card-icon">📞</div>
+              <div class="contact-card-text">
+                <h4>Phone</h4>
+                <a href="tel:+97126543210">+971 2 654 3210</a>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-card-icon">📧</div>
+              <div class="contact-card-text">
+                <h4>Email</h4>
+                <a href="mailto:hello@bakheeta.ae">hello@bakheeta.ae</a>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-card-icon">⏰</div>
+              <div class="contact-card-text">
+                <h4>Working Hours</h4>
+                <p>Daily: 7:00 AM – 11:00 PM</p>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-card-icon">💬</div>
+              <div class="contact-card-text">
+                <h4>WhatsApp</h4>
+                <a href="https://wa.me/97126543210" target="_blank" rel="noopener">Chat with us</a>
+              </div>
+            </div>
+
+            <!-- Social Links -->
+            <div class="social-links">
+              <a href="https://instagram.com/bakheeta" class="social-link" target="_blank" rel="noopener" aria-label="Instagram" id="social-instagram">📸</a>
+              <a href="https://wa.me/97126543210" class="social-link" target="_blank" rel="noopener" aria-label="WhatsApp" id="social-whatsapp">💬</a>
+              <a href="https://twitter.com/bakheeta" class="social-link" target="_blank" rel="noopener" aria-label="Twitter" id="social-twitter">🐦</a>
+              <a href="https://tiktok.com/@bakheeta" class="social-link" target="_blank" rel="noopener" aria-label="TikTok" id="social-tiktok">🎵</a>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="contact-form-wrapper">
+            <h3>Send us a Message</h3>
+            <form id="contactForm">
+              <div class="form-group">
+                <label for="contact-name">Your Name</label>
+                <input type="text" id="contact-name" class="form-input" placeholder="Enter your name" required>
+              </div>
+              <div class="form-group">
+                <label for="contact-email">Email Address</label>
+                <input type="email" id="contact-email" class="form-input" placeholder="your@email.com" required>
+              </div>
+              <div class="form-group">
+                <label for="contact-subject">Subject</label>
+                <input type="text" id="contact-subject" class="form-input" placeholder="How can we help?">
+              </div>
+              <div class="form-group">
+                <label for="contact-message">Message</label>
+                <textarea id="contact-message" class="form-input" placeholder="Tell us more..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary form-submit" id="contact-submit-btn">
+                Send Message ✉️
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <!-- Google Map -->
+        <div class="contact-map">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14529.23046095!2d54.39!3d24.5!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5e665e7f2e1b95%3A0xdce0fc1a1b22fd62!2sAl%20Maryah%20Island%20-%20Abu%20Dhabi%20-%20United%20Arab%20Emirates!5e0!3m2!1sen!2s!4v1700000000000"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Bakheeta Coffee Location">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       BOTTOM NAVIGATION (MOBILE)
+       ============================================ -->
+  <nav class="bottom-nav" id="bottomNav">
+    <div class="bottom-nav-item active" data-page="home">
+      <span class="bottom-nav-icon">🏠</span>
+      <span class="bottom-nav-label">Home</span>
+    </div>
+    <div class="bottom-nav-item" data-page="menu">
+      <span class="bottom-nav-icon">☕</span>
+      <span class="bottom-nav-label">Menu</span>
+    </div>
+    <div class="bottom-nav-item cart-nav-item" id="cartToggleBottom">
+      <span class="bottom-nav-icon">🛒</span>
+      <span class="cart-badge cart-badge-bottom" id="cartBadgeBottom">0</span>
+      <span class="bottom-nav-label">Cart</span>
+    </div>
+    <div class="bottom-nav-item" data-page="about">
+      <span class="bottom-nav-icon">💫</span>
+      <span class="bottom-nav-label">About</span>
+    </div>
+    <div class="bottom-nav-item" data-page="contact">
+      <span class="bottom-nav-icon">📍</span>
+      <span class="bottom-nav-label">Contact</span>
+    </div>
+  </nav>
+
+  <!-- ============================================
+       CART DRAWER
+       ============================================ -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <div class="cart-drawer" id="cartDrawer">
+    <div class="cart-drawer-header">
+      <h3>🛒 Your Cart</h3>
+      <button class="cart-drawer-close" id="cartClose">✕</button>
+    </div>
+    <div class="cart-promo-strip" id="cartPromoStrip">
+      <span>🎉</span> <strong>Buy 2, Get 1 FREE</strong> — cheapest item free!
+    </div>
+    <div class="cart-items" id="cartItems">
+      <!-- Cart items injected by JS -->
+    </div>
+    <div class="cart-empty" id="cartEmpty">
+      <span class="cart-empty-icon">☕</span>
+      <p>Your cart is empty</p>
+      <button class="btn btn-secondary" data-navigate="menu" id="cart-browse-btn">Browse Menu</button>
+    </div>
+    <div class="cart-footer" id="cartFooter">
+      <div class="cart-summary" id="cartSummary">
+        <!-- Summary injected by JS -->
+      </div>
+      <button class="btn btn-primary cart-checkout-btn" id="cartCheckoutBtn">
+        Checkout
+      </button>
+    </div>
+  </div>
+
+  <!-- PWA Install Banner -->
+  <div class="install-banner" id="installBanner">
+    <div class="install-banner-text">
+      <strong>Install Bakheeta</strong>
+      <span>Add to your home screen</span>
+    </div>
+    <button class="btn btn-primary" id="installBtn">Install</button>
+    <span class="install-banner-close" id="installClose">✕</span>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast"></div>
+
+  <!-- JavaScript -->
+  <script src="./script.js"></script>
+</body>
+</html>
